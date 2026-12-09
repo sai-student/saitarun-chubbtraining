@@ -30,3 +30,4 @@ db.employees.find({
 db.employees.find({
     email: "employee75000@example.com"
 }).explain("executionStats").executionStats
+

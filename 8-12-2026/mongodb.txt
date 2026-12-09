@@ -129,3 +129,4 @@ db.employees.updateMany({department:"IT"},{$mul:{salary:1.10}})
 db.employees.deleteOne({
   employeeId:105
 })
+
