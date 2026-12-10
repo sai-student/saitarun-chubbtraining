@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f1f5f9;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        #status {
+            margin: 15px 0;
+        }
+
+        /* Product Grid */
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        /* Product Card */
+        .card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 150px;
+            height: 130px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 16px;
+            min-height: 38px;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px !important;
+            font-weight: bold;
+        }
+
+        .rating {
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Shopping Store</h1>
+
+    <button onclick="loadProducts()">Load Products</button>
+
+    <p id="status">Click the button to load products.</p>
+
+    <!-- Product Cards will appear here -->
+    <div class="product-container" id="productContainer">
+    </div>
+
+    <script>
+
+        async function loadProducts() {
+            try {
+
+                // Display loading message
+                document.getElementById("status")
+                    .textContent = "Loading products...";
+
+                // Call the REST API
+                const response = await fetch(
+                    "https://dummyjson.com/products?limit=12"
+                );
+
+                // Check API status
+                if (!response.ok) {
+                    throw new Error(
+                        "API request failed: " + response.status
+                    );
+                }
+
+                // Convert API response into JavaScript object
+                const data = await response.json();
+
+                // Get products array
+                const products = data.products;
+
+                console.log(products);
+
+                // Get product container
+                const container = document.getElementById(
+                    "productContainer"
+                );
+
+                // Clear previous products
+                container.innerHTML = "";
+
+                // Loop through each product
+                products.forEach(product => {
+
+                    // Create product card
+                    const card = document.createElement("div");
+                    card.className = "card";
+
+                    // Create product image
+                    const img = document.createElement("img");
+                    img.src = product.thumbnail;
+                    img.alt = product.title;
+
+                    // Create product title
+                    const title = document.createElement("h3");
+                    title.textContent = product.title;
+
+                    // Create category
+                    const category = document.createElement("p");
+                    category.textContent = product.category;
+
+                    // Create price
+                    const price = document.createElement("p");
+                    price.className = "price";
+                    price.textContent = "$" + product.price;
+
+                    // Create rating
+                    const rating = document.createElement("p");
+                    rating.className = "rating";
+                    rating.textContent =
+                        "Rating: " + product.rating + "/5";
+
+                    // Create stock
+                    const stock = document.createElement("p");
+                    stock.textContent =
+                        "Stock: " + product.stock;
+
+                    // Add all elements to card
+                    card.appendChild(img);
+                    card.appendChild(title);
+                    card.appendChild(category);
+                    card.appendChild(price);
+                    card.appendChild(rating);
+                    card.appendChild(stock);
+
+                    // Add card to container
+                    container.appendChild(card);
+
+                });
+
+                // Display success message
+                document.getElementById("status")
+                    .textContent =
+                    products.length + " products loaded";
+
+            } catch (error) {
+
+                // Display error message
+                document.getElementById("status")
+                    .textContent = error.message;
+
+                console.error(error);
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

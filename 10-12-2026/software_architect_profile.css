@@ -1,0 +1,237 @@
+/* Simple, clean styling for the Software Architect profile */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 24px;
+    color: #263238;
+    background-color: #f7f9fc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Header and profile photo */
+body > table:first-of-type {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #e1e7ef;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+body > table:first-of-type td {
+    vertical-align: middle;
+}
+
+body > table:first-of-type h1 {
+    margin: 4px 0;
+    color: #17365d;
+    font-size: 32px;
+}
+
+body > table:first-of-type h3 {
+    margin: 4px 0;
+    color: #526579;
+    font-size: 19px;
+}
+
+body > table:first-of-type p {
+    margin: 8px 0;
+}
+
+body > table:first-of-type a {
+    color: #1769aa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+body > table:first-of-type a:hover {
+    text-decoration: underline;
+}
+
+body > table:first-of-type img {
+    display: block;
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #d8e0ea;
+}
+
+/* Section headings and separators */
+h2 {
+    margin-top: 28px;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    color: #17365d;
+    font-size: 23px;
+    border-bottom: 2px solid #dce5ef;
+}
+
+h3 {
+    color: #294b70;
+}
+
+h4 {
+    margin-bottom: 4px;
+    color: #526579;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #dce3eb;
+    margin: 24px 0;
+}
+
+p {
+    margin: 10px 0;
+}
+
+ul {
+    padding-left: 24px;
+}
+
+li {
+    margin: 5px 0;
+}
+
+/* Education table */
+#education + table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-top: 12px;
+}
+
+#education + table th,
+#education + table td {
+    border: 1px solid #d8e0ea;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+#education + table th {
+    color: #17365d;
+    background-color: #eaf0f7;
+}
+
+/* Contact form */
+form {
+    max-width: 560px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 1px solid #e1e7ef;
+    border-radius: 8px;
+}
+
+form p {
+    margin: 12px 0;
+}
+
+form label {
+    display: inline-block;
+    min-width: 115px;
+    font-weight: 600;
+    color: #394b5c;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    max-width: 380px;
+    padding: 9px 10px;
+    margin-top: 5px;
+    border: 1px solid #bdc9d6;
+    border-radius: 5px;
+    font: inherit;
+    background-color: #ffffff;
+}
+
+textarea {
+    max-width: 100%;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #b9d7f2;
+    border-color: #1769aa;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 9px 16px;
+    margin: 6px 8px 0 0;
+    border: 0;
+    border-radius: 5px;
+    font: inherit;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    color: #ffffff;
+    background-color: #1769aa;
+}
+
+input[type="reset"] {
+    color: #263238;
+    background-color: #e5ebf1;
+}
+
+input[type="submit"]:hover {
+    background-color: #125487;
+}
+
+input[type="reset"]:hover {
+    background-color: #d5dee8;
+}
+
+/* Small-screen layout */
+@media (max-width: 650px) {
+    body {
+        margin: 12px auto;
+        padding: 0 14px;
+        font-size: 15px;
+    }
+
+    body > table:first-of-type,
+    body > table:first-of-type tbody,
+    body > table:first-of-type tr,
+    body > table:first-of-type td {
+        display: block;
+        width: 100%;
+    }
+
+    body > table:first-of-type td:last-child {
+        text-align: left;
+        padding-top: 14px;
+    }
+
+    body > table:first-of-type img {
+        width: 150px;
+        height: 150px;
+    }
+
+    #education + table {
+        font-size: 14px;
+    }
+
+    #education + table th,
+    #education + table td {
+        padding: 7px;
+    }
+
+    form label {
+        display: block;
+    }
+}
