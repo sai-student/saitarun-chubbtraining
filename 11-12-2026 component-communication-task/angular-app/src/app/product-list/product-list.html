@@ -1,0 +1,101 @@
+
+<h2>Product List</h2>
+
+<button (click)="toggleProducts()">
+  {{ showProducts ? 'Hide Products' : 'Show Products' }}
+</button>
+
+<button (click)="clearAllProducts()">
+  Clear All Products
+</button>
+
+@if (showProducts) {
+
+  <table border="1" cellpadding="10" cellspacing="0">
+
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>ID</th>
+        <th>Product</th>
+        <th>Price</th>
+        <th>Stock</th>
+        <th>Status</th>
+        <th>Category Information</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      @for (product of products; track product.id; let i = $index) {
+
+        <tr>
+          <td>{{ i + 1 }}</td>
+
+          <td>{{ product.id }}</td>
+
+          <td>{{ product.name }}</td>
+
+          <td>₹{{ product.price }}</td>
+
+          <td>{{ product.stock }}</td>
+
+          <td>
+            @if (product.stock > 5) {
+              <span style="color: green">In Stock</span>
+            }
+            @else if (product.stock >= 1 && product.stock <= 5) {
+              <span style="color: orange">Low Stock</span>
+            }
+            @else {
+              <span style="color: red">Out of Stock</span>
+            }
+          </td>
+
+          <td>
+            @switch (product.category) {
+
+              @case ('Electronics') {
+                Electronic device
+              }
+
+              @case ('Accessories') {
+                Computer accessory
+              }
+
+              @case ('Furniture') {
+                Furniture product
+              }
+
+              @default {
+                Other category
+              }
+
+            }
+          </td>
+
+          <td>
+            <button (click)="deleteProduct(product.id)">
+              Delete
+            </button>
+          </td>
+
+        </tr>
+
+      }
+      @empty {
+        <tr>
+          <td colspan="8">
+            No products available
+          </td>
+        </tr>
+      }
+
+    </tbody>
+  </table>
+
+}
+@else {
+  <p>Products are hidden. Click Show Products to display them.</p>
+}

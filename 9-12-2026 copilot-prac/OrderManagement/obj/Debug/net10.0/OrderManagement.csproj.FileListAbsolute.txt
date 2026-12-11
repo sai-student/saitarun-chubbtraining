@@ -1,0 +1,16 @@
+E:\copilot-prac\OrderManagement\bin\Debug\net10.0\OrderManagement.exe
+E:\copilot-prac\OrderManagement\bin\Debug\net10.0\OrderManagement.deps.json
+E:\copilot-prac\OrderManagement\bin\Debug\net10.0\OrderManagement.runtimeconfig.json
+E:\copilot-prac\OrderManagement\bin\Debug\net10.0\OrderManagement.runtimeconfig.dev.json
+E:\copilot-prac\OrderManagement\bin\Debug\net10.0\OrderManagement.dll
+E:\copilot-prac\OrderManagement\bin\Debug\net10.0\OrderManagement.pdb
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderManagement.GeneratedMSBuildEditorConfig.editorconfig
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderManagement.AssemblyInfoInputs.cache
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderManagement.AssemblyInfo.cs
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderManagement.csproj.CoreCompileInputs.cache
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderManagement.dll
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\refint\OrderManagement.dll
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderManagement.pdb
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderManagement.genruntimeconfig.cache
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\ref\OrderManagement.dll
+E:\copilot-prac\OrderManagement\obj\Debug\net10.0\OrderMan.0917E44C.Up2Date
