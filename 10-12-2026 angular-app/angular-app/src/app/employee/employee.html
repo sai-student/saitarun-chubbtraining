@@ -1,0 +1,35 @@
+<!-- <h2>Employee Profile</h2>
+<p>Employee id: {{employeeId}}</p>
+<p>Name:{{employeeName}}</p>
+<p>Designation:{{designation}}</p>
+<p>Experience:{{experience}}</p> -->
+<!-- <p>Department:{{department}}</p>
+<p>Monthly salary:{{salary}}</p>
+<p>Annual Salary:{{salary*12}}</p> --> 
+
+<!-- <button [disabled]="isDisabled">
+    Edit Employee
+</button>
+<a href="website" target="_blank" rel="noopener">Angular Website</a> -->
+
+<!-- <p>Salary:{{salary}}</p>
+<button (click)="increaseSalary()">Increase Salary</button>
+<button (click)="decreaseSalary()">Decrease Salary</button>
+<button (click)="resetSalary()">Reset Salary</button> -->
+
+
+
+<h2>Edit Employee Details</h2>
+<label>Employee Name:</label>
+<input type="text" [(ngModel)]="employeeName">
+<br><br>
+<label>Department:</label>
+<input type="text" [(ngModel)]="department">
+<br><br>
+<label>Salary:</label>
+<input type="number"[(ngModel)]="salary">
+<h3>updated employee details</h3>
+<p>Name:{{employeeName}}</p>
+<p>Department:{{department}}</p>
+<p>Salary:{{salary}}</p>
+<p>Annual Salary:{{salary*12}}</p>
