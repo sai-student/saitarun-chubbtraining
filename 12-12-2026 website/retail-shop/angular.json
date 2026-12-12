@@ -1,0 +1,15 @@
+{"version":1,"projects":{"retail-shop":{"projectType":"application","root":"","sourceRoot":"src","architect":{
+"build":{"builder":"@angular/build:application","options":{"browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.json","styles":["src/styles.css"]},"configurations":{"development":{"optimization":false,"sourceMap":true}}},
+"serve": {
+  "builder": "@angular/build:dev-server",
+  "options": {
+    "buildTarget": "retail-shop:build:development"
+  }
+}
+}
+}
+},
+"cli": {
+"analytics": false
+}
+}
