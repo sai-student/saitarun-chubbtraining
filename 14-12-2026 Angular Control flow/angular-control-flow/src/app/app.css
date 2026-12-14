@@ -1,0 +1,54 @@
+
+h1 {
+  text-align: center;
+  color: darkblue;
+}
+
+h2 {
+  color: darkslateblue;
+  margin-top: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #eeeeee;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border: none;
+  background-color: steelblue;
+  color: white;
+  border-radius: 5px;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+.days {
+  margin: 15px 0;
+}
+
+.city {
+  padding: 10px;
+  margin: 8px 0;
+  background-color: #eeeeee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

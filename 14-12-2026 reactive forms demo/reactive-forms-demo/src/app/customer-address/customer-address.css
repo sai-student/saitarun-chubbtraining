@@ -1,0 +1,108 @@
+form {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9fafb;
+}
+
+h2 {
+  background-color: #263d83;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+h3 {
+  margin-top: 25px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 8px;
+  font-weight: 500;
+}
+
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+textarea {
+  border-radius: 8px;
+  min-height: 60px;
+  resize: vertical;
+}
+
+.address-box {
+  background-color: white;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.address-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.address-heading label {
+  font-weight: bold;
+}
+
+button {
+  padding: 9px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.remove-btn,
+.clear-btn {
+  background-color: #fff;
+  color: #c03950;
+  border: 1px solid #c03950;
+}
+
+.submit-btn {
+  background-color: #263d83;
+  color: white;
+}
+
+.reset-btn {
+  background-color: #777;
+  color: white;
+}
+
+.actions {
+  margin-top: 15px;
+}
+
+.error,
+.limit-message {
+  color: red;
+  font-size: 13px;
+}
+
+pre {
+  background-color: #eee;
+  padding: 15px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
