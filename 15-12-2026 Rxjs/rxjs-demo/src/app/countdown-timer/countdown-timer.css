@@ -1,0 +1,56 @@
+
+.timer-container {
+  width: 90%;
+  margin: 20px auto;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+h1 {
+  font-size: 65px;
+  margin: 35px 0;
+}
+
+p {
+  font-size: 16px;
+  color: #555;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.start {
+  background-color: #218838;
+}
+
+.stop {
+  background-color: #bd2535;
+}
+
+.reset {
+  background-color: #465365;
+}
+
+button:hover {
+  opacity: 0.85;
+}

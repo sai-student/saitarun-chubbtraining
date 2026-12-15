@@ -1,0 +1,211 @@
+<!-- <h2>RxJS Demonstration</h2>
+
+<button (click)="startObservable()">
+    Start Observable
+</button> -->
+
+
+<!-- -------------------------------------------- -->
+ <!-- <h2>Live Temperature Monitoring</h2>
+
+<button (click)="startObservable()">
+    Start Monitoring
+</button>
+
+<button (click)="stopObservable()">
+    Stop Monitoring
+</button> -->
+
+
+<!-- 
+<h2>Observable Counter</h2>
+
+<h1>{{ counter() }}</h1>
+
+<button (click)="startCounter()">Start</button>
+
+<button (click)="stopCounter()">Stop</button>
+
+<button (click)="resetCounter()">Reset</button> -->
+
+
+<!-- <h2>Live Temperature Monitoring</h2> -->
+
+<!-- <button (click)="startObservable()">
+    Start Monitoring
+</button>  -->
+
+<!-- <button (click)="stopObservable()">
+    Stop Monitoring
+</button> -->
+
+
+
+<!-- <h2>RxJS Practice</h2>
+
+<button (click)="startObservable()">Start Observable</button>
+
+<button (click)="filterSalaries()">Filter Salaries</button>
+
+<button (click)="generateNumbers()">Generate Numbers</button>
+
+<button (click)="multiplesOfFive()">Multiples of Five</button>
+
+<button (click)="oddNumberSquares()">Odd Number Squares</button> -->
+
+
+
+
+<!-- 
+<h2>Notification System</h2>
+
+<button (click)="subscribeUser1()">Subscribe User 1</button>
+
+<button (click)="subscribeUser2()">Subscribe User 2</button>
+
+<br><br>
+
+<button (click)="sendNotification()">Send Notification</button>
+
+<br><br>
+
+<button (click)="unsubscribeUser1()">Unsubscribe User 1</button>
+
+<button (click)="unsubscribeUser2()">Unsubscribe User 2</button> -->
+
+
+
+
+<!-- <h2>BehaviourSubject Demo</h2>
+<button(click)="startObservable()">Start</button> -->
+
+
+<!-- 
+
+<div class="container">
+
+  <h3> Shopping Cart</h3>
+
+  <div class="cart-section">
+    <p>Current Cart Count</p>
+
+    <h1>{{ cartCount }}</h1>
+
+    <button
+      class="remove"
+      (click)="removeProduct()"
+      [disabled]="cartCount === 0">
+      − Remove
+    </button>
+
+    <button class="add" (click)="addProduct()">
+      + Add Product
+    </button>
+  </div>
+
+  <div class="subscribers">
+
+    <div class="subscriber-card">
+      <h4>Subscriber 1</h4>
+
+      <p>{{ subscriber1Active ? 'Subscribed' : 'Not subscribed' }}</p>
+
+      <h2>{{ subscriber1Active ? subscriber1Count : '—' }}</h2>
+
+      <button (click)="subscribe1()">
+        {{ subscriber1Active ? 'Unsubscribe' : 'Subscribe' }}
+      </button>
+    </div>
+
+    <div class="subscriber-card">
+      <h4>Subscriber 2</h4>
+
+      <p>{{ subscriber2Active ? 'Subscribed' : 'Not subscribed' }}</p>
+
+      <h2>{{ subscriber2Active ? subscriber2Count : '—' }}</h2>
+
+      <button (click)="subscribe2()">
+        {{ subscriber2Active ? 'Unsubscribe' : 'Subscribe' }}
+      </button>
+    </div>
+
+  </div>
+
+  <div class="console">
+    <p>Console output</p>
+
+    @if (consoleOutput.length === 0) {
+      <span>No subscriber output yet.</span>
+    }
+
+    @for (message of consoleOutput; track $index) {
+      <div>{{ message }}</div>
+    }
+  </div>
+
+  <button class="reset" (click)="resetDemo()">
+    Reset Demo
+  </button>
+
+</div> -->
+
+<!-- 
+
+//cricket score behaviuoral subject task -->
+
+
+<div class="container">
+
+  <div class="score-board">
+
+    <h2>Live Cricket Score</h2>
+
+    <h1>{{ scoreSubject.value }}</h1>
+
+    <p>Total Runs</p>
+
+    <div class="run-buttons">
+      <button (click)="addRuns(1)">+1</button>
+      <button (click)="addRuns(4)">+4</button>
+      <button (click)="addRuns(6)">+6</button>
+    </div>
+
+    <button class="reset" (click)="resetScore()">
+      Reset Score
+    </button>
+
+  </div>
+
+  <div class="subscribers">
+
+    <div class="subscriber-card">
+
+      <h3>Subscriber 1</h3>
+
+      <h2>{{ subscriber1Score ?? '—' }}</h2>
+
+      <button
+        (click)="subscribe1()"
+        [disabled]="subscriber1 !== undefined">
+        {{ subscriber1 ? 'Subscribed' : 'Subscribe' }}
+      </button>
+
+    </div>
+
+    <div class="subscriber-card">
+
+      <h3>Subscriber 2</h3>
+
+      <h2>{{ subscriber2Score ?? '—' }}</h2>
+
+      <button
+        (click)="subscribe2()"
+        [disabled]="subscriber2 !== undefined">
+        {{ subscriber2 ? 'Subscribed' : 'Subscribe' }}
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
