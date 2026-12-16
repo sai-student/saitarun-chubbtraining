@@ -1,0 +1,25 @@
+
+h2 {
+  color: darkblue;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 15px;
+}
+
+th {
+  background-color: lightblue;
+}
+
+td, th {
+  padding: 10px;
+  text-align: left;
+}
