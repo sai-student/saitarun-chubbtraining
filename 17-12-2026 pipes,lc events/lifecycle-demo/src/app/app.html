@@ -1,0 +1,173 @@
+<!-- <h1>Lifecycle Hooks Demonstration</h1>
+
+<button (click)="showComponent()">
+    Create Component
+</button>
+
+<button (click)="increaseSalary()">
+    Increase Salary
+</button>
+
+<button (click)="hideComponent()">
+    Destroy Component
+</button>
+
+<hr>
+
+@if (showEmployee()) {
+
+    <app-employee [salary]="salary()">
+    </app-employee>
+
+} -->
+
+
+<!-- custom directives -->
+<!-- <h1>Custom Directive Demonstration</h1>
+
+<p appHighlight>
+    Highlight this paragraph
+</p>
+
+<p appHighlight="lightgreen">
+    Employee Details
+</p>
+
+<h2 appHighlight="lightblue">
+    Employee Management System
+</h2>
+
+<button appHighlight="orange">
+    Submit
+</button>
+
+<p>
+    Normal paragraph without directive
+</p> -->
+
+<!-- <h1>Custom Directive Demonstration</h1>
+
+<p changefont>
+    Hover to change font
+</p>
+
+<h2 changefont>
+    Employee Management System
+</h2>
+
+<button changefont>
+    Submit
+</button> -->
+
+<!-- PIPES -->
+
+<!-- <h2>Angular Pipes Demonstration</h2>
+
+<p>Original Name: {{ name }}</p>
+
+<p>Uppercase: {{ name | uppercase }}</p>
+
+<p>Lowercase: {{ name | lowercase }}</p>
+
+<p>Titlecase: {{ name | titlecase }}</p>
+
+<p>Salary: {{ salary | currency:'INR' }}</p>
+
+<p>Joining Date: {{ joiningDate | date:'dd-MMM-yyyy' }}</p>
+
+<p>Performance: {{ performance | percent }}</p>
+
+<p>Rating: {{ rating | number:'1.2-2' }}</p>
+
+<p>Short Name: {{ name | slice:0:5 }}</p>
+
+<pre>{{ employee | json }}</pre> -->
+<!-- 
+next task -->
+<!-- <h2>Customer Information</h2>
+
+<p>Policy Number: {{ policyNumber | mask }}</p>
+
+<p>Account Number: {{ accountNumber | mask:4 }}</p>
+
+<p>Mobile Number: {{ mobileNumber | mask:3 }}</p>
+
+
+ task on pipes (pdf) -->
+
+<!-- <h2>Angular Custom Pipes Demonstration</h2>
+
+<h3>1. Employee Grade Pipe</h3>
+
+<p>Marks: 85</p>
+<p>Grade: {{ 85 | grade }}</p>
+
+<p>Marks: 95</p>
+<p>Grade: {{ 95 | grade }}</p>
+
+<p>Marks: 65</p>
+<p>Grade: {{ 65 | grade }}</p>
+
+<p>Marks: 35</p>
+<p>Grade: {{ 35 | grade }}</p>
+
+<p>Invalid Marks: {{ 120 | grade }}</p>
+
+
+<hr>
+
+<h3>2. File Size Conversion Pipe</h3>
+
+<p>500 Bytes: {{ 500 | fileSize }}</p>
+
+<p>1024 Bytes: {{ 1024 | fileSize }}</p>
+
+<p>2048 Bytes: {{ 2048 | fileSize }}</p>
+
+<p>1048576 Bytes: {{ 1048576 | fileSize }}</p>
+
+<p>1073741824 Bytes: {{ 1073741824 | fileSize }}</p>
+
+
+<hr>
+
+<h3>3. Discount Pipe with Parameters</h3>
+
+<p>Original Price: ₹1000</p>
+<p>After 10% Discount: {{ 1000 | discount | currency:'INR' }}</p>
+
+<p>Original Price: ₹5000</p>
+<p>After 20% Discount: {{ 5000 | discount:20 | currency:'INR' }}</p>
+
+<p>Original Price: ₹2000</p>
+<p>After 15% Discount: {{ 2000 | discount:15 | currency:'INR' }}</p>
+
+<p>Original Price: ₹8000</p>
+<p>After 25% Discount: {{ 8000 | discount:25 | currency:'INR' }}</p> -->
+
+<h1>Content Projection Demo</h1>
+
+<div class="card-container">
+
+    <app-card>
+
+        <h2>Employee Details</h2>
+
+        <p>Name: Rahul Sharma</p>
+        <p>Department: IT</p>
+        <p>Salary: 50000</p>
+
+    </app-card>
+
+    <app-card>
+
+        <h2>Insurance Policy</h2>
+
+        <p>Policy ID: 1001</p>
+        <p>Policy Type: Health Insurance</p>
+
+        <button>View Policy</button>
+
+    </app-card>
+
+</div>
