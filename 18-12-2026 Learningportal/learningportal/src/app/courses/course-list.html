@@ -1,0 +1,48 @@
+<p>
+  Selected category: {{ selectedCategory() }}
+</p>
+
+<table border="1" cellpadding="10" cellspacing="0">
+
+  <tr>
+    <th>ID</th>
+    <th>Course</th>
+    <th>Category</th>
+    <th>Duration</th>
+    <th>Fee</th>
+    <th>Details</th>
+  </tr>
+
+  @for (course of filteredCourses(); track course.id) {
+
+    <tr>
+      <td>{{ course.id }}</td>
+      <td>{{ course.name }}</td>
+      <td>{{ course.category }}</td>
+      <td>{{ course.duration }}</td>
+      <td>{{ course.fee }}</td>
+
+        <td>
+  <a href="javascript:void(0)" (click)="viewDetails(course)">
+    View Details
+  </a>
+</td>
+
+    </tr>
+
+  }
+
+</table>
+@if (selectedCourse(); as course) {
+
+  <hr>
+
+  <h2>Course Details</h2>
+
+  <p><b>ID:</b> {{ course.id }}</p>
+  <p><b>Course Name:</b> {{ course.name }}</p>
+  <p><b>Category:</b> {{ course.category }}</p>
+  <p><b>Duration:</b> {{ course.duration }}</p>
+  <p><b>Fee:</b> {{ course.fee }}</p>
+
+}
