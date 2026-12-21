@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@angular/common": "^22.3.4",
+    "@angular/platform-browser": "^22.3.4",
+    "@angular/router": "^22.3.4",
+    "@ngrx/store": "^22.0.1"
+  }
+}
