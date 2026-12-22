@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\ireport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\ireport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\salaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\salaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\vst93\\source\\repos\\consoleapp2\\consoleapp2\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DBC53C-5D61-4A6B-922B-32C53E2BD060}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeToolTip": "ConsoleApp2\\Program.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAqwCUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T08:39:26.891Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\ReportService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\ReportService.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\ReportService.cs",
+              "RelativeToolTip": "ConsoleApp2\\ReportService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvwcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:54:00.631Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalaryService.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\SalaryService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\SalaryService.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\SalaryService.cs",
+              "RelativeToolTip": "ConsoleApp2\\SalaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:16:44.5Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IReport.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\IReport.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\IReport.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\IReport.cs",
+              "RelativeToolTip": "ConsoleApp2\\IReport.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:32:25.911Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Engine.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\Engine.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Engine.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\Engine.cs",
+              "RelativeToolTip": "ConsoleApp2\\Engine.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T08:52:24.11Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\EmployeeRepository.cs",
+              "RelativeToolTip": "ConsoleApp2\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:22:10.964Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Employee.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\Employee.cs",
+              "RelativeToolTip": "ConsoleApp2\\Employee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T08:41:13.515Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\EmailService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\EmailService.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp2\\ConsoleApp2\\EmailService.cs",
+              "RelativeToolTip": "ConsoleApp2\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:23:11.231Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
