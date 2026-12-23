@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vst93\\source\\repos\\ConsoleApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6329CA87-9671-25ED-4A09-4EEA9EF96758}|ConsoleApp3\\ConsoleApp3.csproj|c:\\users\\vst93\\source\\repos\\consoleapp3\\consoleapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6329CA87-9671-25ED-4A09-4EEA9EF96758}|ConsoleApp3\\ConsoleApp3.csproj|solutionrelative:consoleapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6329CA87-9671-25ED-4A09-4EEA9EF96758}|ConsoleApp3\\ConsoleApp3.csproj|c:\\users\\vst93\\source\\repos\\consoleapp3\\consoleapp3\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6329CA87-9671-25ED-4A09-4EEA9EF96758}|ConsoleApp3\\ConsoleApp3.csproj|solutionrelative:consoleapp3\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StringExtension.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp3\\ConsoleApp3\\StringExtension.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\StringExtension.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp3\\ConsoleApp3\\StringExtension.cs",
+              "RelativeToolTip": "ConsoleApp3\\StringExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:43:45.402Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vst93\\source\\repos\\ConsoleApp3\\ConsoleApp3\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\Program.cs",
+              "ToolTip": "C:\\Users\\vst93\\source\\repos\\ConsoleApp3\\ConsoleApp3\\Program.cs",
+              "RelativeToolTip": "ConsoleApp3\\Program.cs",
+              "ViewState": "AgIAACIFAAAAAAAAAAAAADUFAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T03:43:02.624Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
